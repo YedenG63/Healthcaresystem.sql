@@ -1,0 +1,6 @@
+.env
+*.log
+*.sql.gz
+*.dump
+.DS_Store
+Thumbs.db
