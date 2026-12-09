@@ -40,12 +40,12 @@ FOREIGN KEY (Department_id) REFERENCES  Departments(Department_id)
 CREATE TABLE Appointments(
 Appointment_Id int AUTO_INCREMENT PRIMARY KEY,
 patient_id int NOT NULL,
-Staff_id int NOT NULL,
+Staff_schedule_id int NOT NULL,
 Appointment_DateAnd_Time datetime,
 Appointment_Status Varchar(50) NOT NULL
 	CHECK (Appointment_Status IN ('Scheduled','completed','cancelled','Missed')),
 FOREIGN KEY (patient_id) REFERENCES Patients(Patient_id),
-FOREIGN KEY (Staff_id) REFERENCES Staff(Staff_id) 
+FOREIGN KEY (Staff_Schedule_id) REFERENCES Staff_Schedules (Staff_Schedule_id) 
 );
 
 CREATE TABLE Medical_Records(
@@ -164,7 +164,8 @@ DESCRIBE Patients;
 DESCRIBE Staff;
 DESCRIBE Appointments;
 DESCRIBE Rooms;
-DESCRIBE Room_Type;
+DESCRIBE Room_Types;
 DESCRIBE Room_Assignments;
-DESCRIBE Payments;
+DESCRIBE Payment;
 DESCRIBE Billing;
+
