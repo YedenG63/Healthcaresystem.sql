@@ -34,14 +34,16 @@ This project covers a health care management system built to simulate a real-wor
 |patients| Stores patients' Information|
 |staff| Stores staffs' Information|
 |Departments| List of the clinic's departments|
-|Appointments| manages patients appointments|
-|Room| tracks and stores information about rooms|
-|Medical Records| stores patients medical records|
-|Medication| stores information about medication|
-|Prescriptions| stores records about doctors prescription to patients|
-|Prescriptions Items| stores medication details|
-|staff schedules| stores staff schedules information|
-|Billing| stores amount due by the patients|
-|payments| stores information about payments|
+|Appointments| Manages patients appointments|
+|Room| Tracks and stores information about rooms|
+|Room_Type| Strores descriptions about different categories of rooms|
+|Room_Assignments| Manages room allocations and distribution| 
+|Medical Records| Stores patients medical records|
+|Medication| Stores information about medication|
+|Prescriptions| Stores records about doctors prescription to patients|
+|Prescriptions Items| Stores medication details|
+|staff schedules| Stores staff schedules information|
+|Billing| Stores amount due by the patients|
+|payments| Stores information about payments|
 
 
